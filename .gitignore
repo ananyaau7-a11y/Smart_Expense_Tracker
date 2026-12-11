@@ -1,0 +1,20 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Local backup files
+*_backup.py
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# SQLite temporary files
+*.db-journal
+
+# Operating system files
+.DS_Store
+Thumbs.db
