@@ -74,15 +74,27 @@ The application uses SQLite for persistent data storage.
 
 ## 4. Screenshots
 
-The following screenshots demonstrate the working application:
+The following screenshots demonstrate the database operations, application interface, and successful testing of all major features.
 
-1. Database creation – `screenshots/`
-2. Dashboard top – `app_01_dashboard_top.png`
-3. Dashboard bottom – `app_02_dashboard_bottom.png`
-4. Add expense form – `app_03_add_expense_form.png`
-5. Expense added successfully – `app_04_expense_added_successfully.png`
-6. View expenses – `app_05_view_expenses_top.png`
-7. Category summary – `app_07_category_summary_top.png`
+### Mandatory Screenshots
+
+1. **Database creation:** `screenshots/01_database_created.png`
+2. **Expense added successfully:** `screenshots/app_04_expense_added_successfully.png`
+3. **View expenses:** `screenshots/app_05_view_expenses.png`
+4. **Total expense calculation:** `screenshots/03_total_expense.png`
+5. **Category-wise summary:** `screenshots/05_category_summary.png`
+
+### Additional Screenshots
+
+6. Dashboard top – `screenshots/app_01_dashboard_top.png`
+7. Dashboard bottom – `screenshots/app_02_dashboard_bottom.png`
+8. Add expense form – `screenshots/app_03_add_expense_form.png`
+9. Expense records in database – `screenshots/02_expense_records.png`
+10. Highest expense calculation – `screenshots/04_highest_expense.png`
+11. Category summary top – `screenshots/app_07_category_summary_top.png`
+12. Category summary bottom – `screenshots/app_06_category_summary_bottom.png`
+
+These screenshots provide visual evidence of database creation, data insertion, retrieval, calculations, and application functionality.
 
 Additional screenshots may be included for pages that require scrolling.
 

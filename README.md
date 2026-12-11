@@ -31,22 +31,30 @@ Smart Expense Tracker is a web-based expense management application developed us
 - Shopping
 - Others
 
-## 5. Project Structure
-
+## 5.Project Structure
 Smart_Expense_Tracker/
 │
 ├── .venv/
 ├── screenshots/
+│   ├── 01_database_created.png
+│   ├── 02_expense_records.png
+│   ├── 03_total_expense.png
+│   ├── 04_highest_expense.png
+│   ├── 05_category_summary.png
+│   └── (application screenshots)
+│
 ├── documentation/
 │   └── Project_Report.md
+│
 ├── app.py
-├── app_backup.py
 ├── database.py
-├── database_backup.py
 ├── expenses.db
 ├── prompts.md
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
+```
+
 
 
 ## 6. Installation and Execution
